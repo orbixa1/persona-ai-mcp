@@ -40,5 +40,6 @@ export class PersonaAI extends McpAgent {
         ],
       })
     );
-  }
 }
+} 
+export default PersonaAI.serve("/mcp");
